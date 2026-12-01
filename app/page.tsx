@@ -13,9 +13,9 @@ export const metadata: Metadata = {
 };
 
 const chunkSize = 3;
-const kodrows: kodCards[] = [];
-const musikrows: musikCards[] = [];
-const textrows: textCards[] = [];
+const kodrows: typeof kodCards[] = [];
+const musikrows: typeof musikCards[] = [];
+const textrows: typeof textCards[] = [];
 const card: string[] = [];
 
 for (let i = 0; i < kodCards.length; i += chunkSize) {
