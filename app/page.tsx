@@ -1,11 +1,11 @@
 import Image from "next/image";
 import type { Metadata } from 'next';
-import Header from "@/components/header.tsx";
-import SectionTitle from '@/components/sectiontitle.tsx';
+import Header from "@/components/header";
+import SectionTitle from '@/components/sectiontitle';
 import kodCards from '@/data/kododesign.json';
 import musikCards from '@/data/musik.json';
 import textCards from '@/data/text.json';
-import Card from '@/components/card.tsx';
+import Card from '@/components/card';
 
 export const metadata: Metadata = {
   title: 'Andreas Rimheden - musik och andra skapelser',
@@ -91,7 +91,7 @@ export default function Home() {
     ))}        
     </div>
     </main>
-      <footer class="container">
+      <footer className="container">
         <p>&copy; Andreas Rimheden 2017-2026</p>
       </footer>
     </>
