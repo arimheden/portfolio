@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "AShop",
+    "description": "Troligtvis världens första open source e-handelsplattform, utvecklad av Andreas. Första versionen släpptes 2001 och programmet utvecklades aktivt till 2021. AShop var banbrytande i det att det stödde affiliate-marknadsföring och leverans av digitala varor (eböcker, programvara, mp3 etc) redan i första versionen. Sedan dess har det byggts på med massor av funktioner och stöd för de flesta populära betalningstjänster, såsom PayPal och Stripe.",
+    "image": "/img/ashop.png",
+    "url": "http://www.ashopsoftware.com"
+  },
+  {
+    "id": 2,
+    "title": "Internetprint",
+    "description": "Webbtjänst för beställning och automatiskt tryck av reklam samt leverans till adresslista. Utvecklad i php med koppling till postgreSQL-databas. Utvecklades under min anställning på företaget Linux Konsult AB i Malmö.",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": 3,
+    "title": "DK9 Hundskola",
+    "description": "Kurser i bl.a. yrkesinriktat specialsök där jag är instruktör. Jag har även designat och administrerar företagets webbplats.",
+    "image": "/img/dk9hundskola.png",
+    "url": "https://www.dk9hundskola.se"
+  }
+]

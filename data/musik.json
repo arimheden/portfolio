@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Execunit",
+    "description": "Retrofuturistisk robotmusik inspirerad av Kraftwerk, Klinik, John Carpenter och dystopiska science fiction-filmer såsom Terminator, Matrix och The 13th Floor. Debutalbumet Prophecy släpptes våren 2026 av danska Town and Towers Records.",
+    "image": "/img/execunit.jpg",
+    "url": "http://execunit.com"
+  },
+  {
+    "id": 2,
+    "title": "Eternity Range",
+    "description": "Mörk, minimalistisk synthpop, ofta med existensiella texter. Bestående av Andreas och sångerskan Marie Hagelqvist. Startade 2000. Debutskivan Private Void gavs ut av grekiska skivbolaget Capp Glaufx 2002 och uppföljaren Solitude av amerikanska bolaget Kinetik Records 2005. Numera ges projektets musik ut av danska Town and Towers Records.",
+    "image": "/img/eternityrange.jpg",
+    "url": "http://www.eternityrange.com"
+  },
+  {
+    "id": 3,
+    "title": "Morticians",
+    "description": "Tung, brutal industrisynth med skräckfilmsinfluenser. Bildades 1991 av Andreas Rimheden och Stefan Thor. Första demon Mutilation Recreation släpptes på dubbel CD först 12 år efter att den spelades in av svenska skivbolaget Plutonium Distribution 2015. En uppföljare med titeln Voidwalker spelades därefter in av Andreas Rimheden och Marie Hagelqvist från Eternity Range, då Stefan lämnat bandet, och släpptes digitalt 2010.",
+    "image": "/img/morticians.jpg",
+    "url": "http://www.morticiansmusic.com"
+  },
+  {
+    "id": 4,
+    "title": "Blippblopporkestern",
+    "description": "Synthpop på skånska. Soloprojekt som inleddes sommaren 2012. Tre album släppta: Elektroromantik (2013), För Frihet (2016) och Människomusik (2018). De första två enbart digitalt, senaste skivan släpptes däremot av skivbolaget Scentair Records på CD.",
+    "image": "/img/blippblopporkestern.jpg",
+    "url": "https://open.spotify.com/artist/186tJhWuKwuEj7hHlDlPvh"
+  },  
+  {
+    "id": 5,
+    "title": "Nervkållaps",
+    "description": "Kultsynth med svenska texter. Bildades 1994 av Andreas och kusinen Jonas Rimheden och lades ner 2004 då Jonas valde att hoppa av. Blandade synthpop och minimalistisk industrisynth med surrealism och humor, framfört med en säregen sångstil av Jonas som influerats bl.a. av Skumberg i 80-tals TV-serien Solstollarna. Gav ut en CD med titeln Den finske mohikanen på skivbolaget Irritum 2003.",
+    "image": "/img/nervkollaps.jpg",
+    "url": "https://open.spotify.com/artist/3PE7uJ3XQf5SbzvYKK848A"
+  },
+  {
+    "id": 6,
+    "title": "OnLoad",
+    "description": "Catchy, glad, färgsprakande synthpop som bildades som ett mer muntert sidoprojekt till Eternity Range av Andreas Rimheden och Marie Hagelqvist. Demon med titeln Evolution spelades in 2003 och släpptes digitalt av bandet själva ca 10 år senare.",
+    "image": "/img/onload.jpg",
+    "url": "https://open.spotify.com/artist/6GNyIOBXdNlEmMhHe75W3j"
+  }    
+]

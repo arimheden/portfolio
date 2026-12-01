@@ -1,0 +1,16 @@
+"use client";
+
+export default function Header() {
+  return (          
+      <div className="row p-5 mt-5 text-left bg-image flush jumbotron text-white">
+        <div className="col-2"></div>
+        <div className="col">
+          <div className="container">
+            <h1 className="display-2">Andreas Rimheden</h1>
+            <p>Digitala kreationer</p>
+          </div>
+        </div>
+        <div className="col-2"></div>
+      </div>
+  );
+}      

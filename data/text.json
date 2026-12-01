@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Libendo",
+    "description": "Utbildningsmaterial för både elearning och tryck inom Windows och Office.",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": 2,
+    "title": "Level presenterar World of Warcraft",
+    "description": "Regelbundna artiklar om spelvärlden Azeroths historia och att rollspela i World of Warcraft för en speltidning som var populär under spelets storhetstid.",
+    "image": "/img/levelwow.jpg",
+    "url": ""
+  } 
+]
