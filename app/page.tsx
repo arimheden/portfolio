@@ -10,14 +10,13 @@ import Card from '@/components/card';
 export const metadata: Metadata = {
   title: 'Andreas Rimheden - musik och andra skapelser',
   description: 'Andreas Rimheden - musik och andra skapelser',
-  viewport: 'width=device-width, initial-scale=1, shrink-to-fit=no',
-  charset: 'utf-8'
 };
 
 const chunkSize = 3;
-const kodrows = [];
-const musikrows = [];
-const textrows = [];
+const kodrows: kodCards[] = [];
+const musikrows: musikCards[] = [];
+const textrows: textCards[] = [];
+const card: string[] = [];
 
 for (let i = 0; i < kodCards.length; i += chunkSize) {
   kodrows.push(kodCards.slice(i, i + chunkSize));
