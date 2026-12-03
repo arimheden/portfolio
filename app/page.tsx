@@ -89,7 +89,7 @@ export default function Home() {
     ))}        
     </div>
     </main>
-      <footer className="container">
+      <footer className="container footer">
         <p>&copy; Andreas Rimheden 2017-2026</p>
       </footer>
     </>
