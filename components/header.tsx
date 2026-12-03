@@ -7,7 +7,7 @@ export default function Header() {
         <div className="col">
           <div className="container">
             <h1 className="display-2">Andreas Rimheden</h1>
-            <p>Digitala kreationer</p>
+            <p><a href="https://arimheden.github.io/cv/" className="btn btn-primary">Mitt CV</a></p>
           </div>
         </div>
         <div className="col-2"></div>

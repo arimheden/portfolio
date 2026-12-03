@@ -71,7 +71,6 @@ export default function Home() {
         
     ))}    
     <SectionTitle title="Musik" />
-    <SectionTitle title="Text" />
     { musikrows.map((row, rowIndex) => (
         <div key={rowIndex} className="row mt-3">
           <div className="col-2"></div>
